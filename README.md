@@ -24,11 +24,13 @@ Din mein Paytm par data analyst. Pehle Android aur Flutter apps banata tha, ab n
 
 Aur dashboards dekhne hain? [Tableau Public par 11 pade hain](https://public.tableau.com/app/profile/yavnish3).
 
-### Baaki repos
+### Saare 21 repos
 
-- **Data:** [House Price Prediction](https://github.com/yavnish3/Advanced-House-Price-Prediction)
-- **Android (Java):** [E-commerce App](https://github.com/yavnish3/E-commerce-app) · [QR Bar Scanner](https://github.com/yavnish3/QR-Bar-Scanner) · [School App](https://github.com/yavnish3/My_School_App)
+- **Data:** [Walmart Sales](https://github.com/yavnish3/Walmart_Sales_Analysis) · [Black Friday Sales](https://github.com/yavnish3/Black-Friday-Data-Analysis-) · [IPL Analysis](https://github.com/yavnish3/IPL-Data-Analysis-using-SQL) · [Zomato Dataset](https://github.com/yavnish3/Zomato-dataset-Analysis) · [Flight Prediction](https://github.com/yavnish3/Flight-Prediction-Data-Analysis) · [House Price Prediction](https://github.com/yavnish3/Advanced-House-Price-Prediction)
+- **Python:** [sql_daily_bot](https://github.com/yavnish3/sql_daily_bot) · [insta_post](https://github.com/yavnish3/insta_post) · [test_demo_y_v](https://github.com/yavnish3/test_demo_y_v) · [test_in_up](https://github.com/yavnish3/test_in_up) · [test_y_30sec](https://github.com/yavnish3/test_y_30sec)
+- **Android (Java):** [Social Media App](https://github.com/yavnish3/Social-Media-App) · [E-commerce App](https://github.com/yavnish3/E-commerce-app) · [QR Bar Scanner](https://github.com/yavnish3/QR-Bar-Scanner) · [School App](https://github.com/yavnish3/My_School_App)
 - **Flutter (Dart):** [Chat](https://github.com/yavnish3/flutter_chat) · [Shop](https://github.com/yavnish3/shop_app) · [Meals](https://github.com/yavnish3/meals_app) · [Great Places](https://github.com/yavnish3/great_places) · [Wall Decore](https://github.com/yavnish3/wall_decore)
+- **C++:** [Bike Rent App](https://github.com/yavnish3/bike_rent_app)
 
 ## Ab tak ka scene
 
