@@ -82,6 +82,9 @@ for i, r in enumerate(repos, 1):
     kept.add(file)
     tiles.append(f'<a href="{r["html_url"]}"><img src="assets/repos/{file}" width="32%" '
                  f'alt="{html.escape(title)}, {html.escape(language)}, {date}"></a>')
+# GitHub serves the previous README for a minute or so, so keep the images it points to until the next run
+with open("README.md", encoding="utf-8") as f:
+    kept |= set(re.findall(r'assets/repos/([^"?]+\.svg)', f.read()))
 for old in folder.glob("*.svg"):
     if old.name not in kept:
         old.unlink()
