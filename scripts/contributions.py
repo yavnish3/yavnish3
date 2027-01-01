@@ -157,12 +157,12 @@ svg = f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1192 408" role="i
 <rect width="1192" height="408" rx="28" fill="{INK}"/>{stars}
 <text x="38" y="42" font-size="18" fill="{PINK}" {BLACK}>SCORE</text>{board}
 <text x="1156" y="42" text-anchor="end" font-size="18" fill="{PINK}" {BLACK}>PLAYER 1: AVNISH</text>
-<text x="1156" y="78" text-anchor="end" font-size="24" fill="{CREAM}" {SANS}>{score} contributions, {len(shots)} active din</text>
+<text x="1156" y="78" text-anchor="end" font-size="24" fill="{CREAM}" {SANS}>{score} contributions, {len(shots)} active days</text>
 {months}<g fill="{EMPTY}">{grid}</g>{art}
 {boss}
 <g class="a" style="animation-name:ship"><g transform="translate({sx - 16:.1f} {SHIP_Y})"><path class="f" d="M12 32h8v10h-8z" fill="#FF6A3D"/><path d="M14 0h4v6h4v8h6v6h4v12h-8v-4H8v4H0V20h4v-6h6V6h4z" fill="{LIME}"/><path d="M14 12h4v8h-4z" fill="{INK}"/></g></g>
-<g class="a o" style="animation-name:end"><rect x="316" y="134" width="560" height="140" rx="20" fill="{LIME}"/><text x="596" y="202" text-anchor="middle" font-size="50" fill="{INK}" {BLACK}>STAGE CLEAR!</text><text x="596" y="246" text-anchor="middle" font-size="27" fill="{INK}" {SANS}>30+ ghante bache, har hafte</text></g>
-<text x="994" y="387" text-anchor="end" font-size="18" fill="{CREAM}" {SANS}>1 goli</text>{legend}<text x="1104" y="387" font-size="18" fill="{CREAM}" {SANS}>4 goli</text></svg>
+<g class="a o" style="animation-name:end"><rect x="316" y="134" width="560" height="140" rx="20" fill="{LIME}"/><text x="596" y="202" text-anchor="middle" font-size="50" fill="{INK}" {BLACK}>STAGE CLEAR!</text><text x="596" y="246" text-anchor="middle" font-size="27" fill="{INK}" {SANS}>30+ hours saved every week</text></g>
+<text x="994" y="387" text-anchor="end" font-size="18" fill="{CREAM}" {SANS}>1 hit</text>{legend}<text x="1104" y="387" font-size="18" fill="{CREAM}" {SANS}>4 hits</text></svg>
 '''
 with open(OUT, "w", encoding="utf-8") as f:
     f.write(svg)

@@ -117,7 +117,7 @@ for old in folder.glob("*.svg"):
         old.unlink()
 
 grid = "\n".join(" ".join(tiles[i:i + 3]) for i in range(0, len(tiles), 3))
-block = f"{START}\n## Stage select: saare {len(repos)} repos\n\n{grid}\n{END}"
+block = f"{START}\n## Stage select: all {len(repos)} repos\n\n{grid}\n{END}"
 with open("README.md", encoding="utf-8") as f:
     text = f.read()
 text, n = re.subn(re.escape(START) + ".*?" + re.escape(END), lambda _: block, text, flags=re.S)

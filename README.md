@@ -1,15 +1,15 @@
 <img src="assets/hero.svg" width="100%" alt="Avnish Yadav, data analyst at Paytm">
 
-### Data se baatein nikalta hoon. Kabhi SQL se, kabhi Python se.
+### I get data to talk. Sometimes in SQL, sometimes in Python.
 
-Din mein Paytm par data analyst. Pehle Android aur Flutter apps banata tha, ab numbers ke peeche hoon. Ayodhya se, Noida mein.
+Data analyst at Paytm. I used to build Android and Flutter apps, now I chase numbers. From Ayodhya, based in Noida.
 
 ## Player 1: contributions
 
-<img src="assets/game.svg" width="100%" alt="Arcade game jismein har monster ek active din hai, pichhle 1 saal ke GitHub contributions">
+<img src="assets/game.svg" width="100%" alt="Arcade game where every monster is an active day from the last year of GitHub contributions">
 
 <!-- repos:start -->
-## Stage select: saare 21 repos
+## Stage select: all 21 repos
 
 <a href="https://github.com/yavnish3/sql_daily_bot"><img src="assets/repos/sql_daily_bot-00158bff.svg" width="32%" alt="sql_daily_bot, Python, Jan 2027"></a> <a href="https://github.com/yavnish3/test_demo_y_v"><img src="assets/repos/test_demo_y_v-2645fbc9.svg" width="32%" alt="test_demo_y_v, Python, Dec 2026"></a> <a href="https://github.com/yavnish3/test_y_30sec"><img src="assets/repos/test_y_30sec-5a30b582.svg" width="32%" alt="test_y_30sec, Python, Dec 2026"></a>
 <a href="https://github.com/yavnish3/test_in_up"><img src="assets/repos/test_in_up-445ff46d.svg" width="32%" alt="test_in_up, Python, Dec 2026"></a> <a href="https://github.com/yavnish3/insta_post"><img src="assets/repos/insta_post-98988442.svg" width="32%" alt="insta_post, Python, Nov 2026"></a> <a href="https://github.com/yavnish3/Walmart_Sales_Analysis"><img src="assets/repos/Walmart_Sales_Analysis-40d7f724.svg" width="32%" alt="Walmart Sales, SQL, Aug 2023"></a>
@@ -20,26 +20,26 @@ Din mein Paytm par data analyst. Pehle Android aur Flutter apps banata tha, ab n
 <a href="https://github.com/yavnish3/E-commerce-app"><img src="assets/repos/E-commerce-app-62970078.svg" width="32%" alt="E-commerce App, Java, Oct 2020"></a> <a href="https://github.com/yavnish3/QR-Bar-Scanner"><img src="assets/repos/QR-Bar-Scanner-db46c804.svg" width="32%" alt="QR Bar Scanner, Java, Sep 2020"></a> <a href="https://github.com/yavnish3/My_School_App"><img src="assets/repos/My_School_App-cf294b24.svg" width="32%" alt="School App, Java, May 2020"></a>
 <!-- repos:end -->
 
-## Inventory: mere skills
+## Inventory: my skills
 
 <img src="assets/inv-sql.svg" width="49%" alt="SQL: MySQL, PostgreSQL, SQL Server, CTEs, Window Functions, Stored Procedures, Query Optimisation"> <img src="assets/inv-python.svg" width="49%" alt="Python: Pandas, NumPy, Matplotlib, Seaborn, ETL, Data Cleaning, Data Wrangling">
 <img src="assets/inv-dashboards.svg" width="49%" alt="Dashboards: Power BI, DAX, Tableau, Apache Superset, KPI Dashboards"> <img src="assets/inv-excel.svg" width="49%" alt="Excel + Sheets: Pivot Tables, VBA Macros, Power Query, VLOOKUP, Google Sheets, Apps Script">
 <img src="assets/inv-analysis.svg" width="49%" alt="Analysis: Funnel Analysis, EDA, A/B Testing, Root Cause Analysis, Hypothesis Testing"> <img src="assets/inv-workflow.svg" width="49%" alt="Workflow: Git, GitHub, Jupyter, VS Code, Jira, Data Reconciliation">
 
-<img src="assets/stats.svg" width="100%" alt="4+ saal data analysis, 30+ ghante manual kaam bacha har hafte, 11 public Tableau dashboards">
+<img src="assets/stats.svg" width="100%" alt="4+ years in data analysis, 30+ hours of manual work saved weekly, 11 public Tableau dashboards">
 
-Aur dashboards dekhne hain? [Tableau Public par 11 pade hain](https://public.tableau.com/app/profile/yavnish3).
+Want to see dashboards? [There are 11 on Tableau Public](https://public.tableau.com/app/profile/yavnish3).
 
 ## Quest log: experience
 
-**Paytm, Data Analyst** (Oct 2023 se ab tak)
-- Manual Excel reports ko Python aur SQL pipelines par daala, har hafte 30+ ghante bache
-- Merchant onboarding reporting sambhalta hoon, har cycle mein millions of records
-- Apache Superset dashboards banaye, taaki teams apne numbers khud dekh sakein
+**Paytm, Data Analyst** (Oct 2023 to present)
+- Moved manual Excel reports to Python and SQL pipelines, saving 30+ hours every week
+- Own merchant onboarding reporting, covering millions of records per cycle
+- Built Apache Superset dashboards so teams can check their own numbers
 
-**Tech Mahindra, Associate Software Engineer** (Nov 2021 se Apr 2023)
-- MIS, SLA aur incident reports, Excel aur SQL automation ke saath
+**Tech Mahindra, Associate Software Engineer** (Nov 2021 to Apr 2023)
+- Produced MIS, SLA and incident reports, and automated the prep with Excel and SQL
 
-## Co-op mode: milte hain
+## Co-op mode: let's connect
 
-[LinkedIn](https://www.linkedin.com/in/yavnish3) · [Tableau](https://public.tableau.com/app/profile/yavnish3) · [X par @avnish_ydv](https://x.com/avnish_ydv) · [Saare repos](https://github.com/yavnish3?tab=repositories)
+[LinkedIn](https://www.linkedin.com/in/yavnish3) · [Tableau](https://public.tableau.com/app/profile/yavnish3) · [X @avnish_ydv](https://x.com/avnish_ydv) · [All repos](https://github.com/yavnish3?tab=repositories)
