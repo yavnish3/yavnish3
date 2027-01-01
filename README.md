@@ -20,19 +20,13 @@ Din mein Paytm par data analyst. Pehle Android aur Flutter apps banata tha, ab n
 <a href="https://github.com/yavnish3/E-commerce-app"><img src="assets/repos/E-commerce-app-62970078.svg" width="32%" alt="E-commerce App, Java, Oct 2020"></a> <a href="https://github.com/yavnish3/QR-Bar-Scanner"><img src="assets/repos/QR-Bar-Scanner-db46c804.svg" width="32%" alt="QR Bar Scanner, Java, Sep 2020"></a> <a href="https://github.com/yavnish3/My_School_App"><img src="assets/repos/My_School_App-cf294b24.svg" width="32%" alt="School App, Java, May 2020"></a>
 <!-- repos:end -->
 
-## Power-ups: mere skills
+## Inventory: mere skills
 
-<img src="assets/skill-sql.svg" width="49%" alt="SQL: MySQL, PostgreSQL, SQL Server, CTEs, Window Functions, Stored Procedures, Query Optimisation"> <img src="assets/skill-python.svg" width="49%" alt="Python: Pandas, NumPy, Matplotlib, Seaborn, ETL, Data Cleaning, Data Wrangling">
-<img src="assets/skill-bi.svg" width="49%" alt="Dashboards: Power BI, DAX, Tableau, Apache Superset, KPI Dashboards"> <img src="assets/skill-excel.svg" width="49%" alt="Excel + Sheets: Pivot Tables, VBA Macros, Power Query, VLOOKUP, Google Sheets, Apps Script">
-<img src="assets/skill-analysis.svg" width="49%" alt="Analysis: Funnel Analysis, EDA, A/B Testing, Root Cause Analysis, Hypothesis Testing"> <img src="assets/skill-workflow.svg" width="49%" alt="Workflow: Git, GitHub, Jupyter, VS Code, Jira, Data Reconciliation">
+<img src="assets/inv-sql.svg" width="49%" alt="SQL: MySQL, PostgreSQL, SQL Server, CTEs, Window Functions, Stored Procedures, Query Optimisation"> <img src="assets/inv-python.svg" width="49%" alt="Python: Pandas, NumPy, Matplotlib, Seaborn, ETL, Data Cleaning, Data Wrangling">
+<img src="assets/inv-dashboards.svg" width="49%" alt="Dashboards: Power BI, DAX, Tableau, Apache Superset, KPI Dashboards"> <img src="assets/inv-excel.svg" width="49%" alt="Excel + Sheets: Pivot Tables, VBA Macros, Power Query, VLOOKUP, Google Sheets, Apps Script">
+<img src="assets/inv-analysis.svg" width="49%" alt="Analysis: Funnel Analysis, EDA, A/B Testing, Root Cause Analysis, Hypothesis Testing"> <img src="assets/inv-workflow.svg" width="49%" alt="Workflow: Git, GitHub, Jupyter, VS Code, Jira, Data Reconciliation">
 
 <img src="assets/stats.svg" width="100%" alt="4+ saal data analysis, 30+ ghante manual kaam bacha har hafte, 11 public Tableau dashboards">
-
-## Main missions: projects
-
-<a href="https://github.com/yavnish3/Walmart_Sales_Analysis"><img src="assets/walmart.svg" width="49%" alt="Walmart Sales Analysis in SQL"></a> <a href="https://github.com/yavnish3/Black-Friday-Data-Analysis-"><img src="assets/blackfriday.svg" width="49%" alt="Black Friday Sales Analysis in Python"></a>
-<a href="https://github.com/yavnish3/Social-Media-App"><img src="assets/social.svg" width="49%" alt="Social Media App, Java and Firebase"></a> <a href="https://github.com/yavnish3/IPL-Data-Analysis-using-SQL"><img src="assets/ipl.svg" width="49%" alt="IPL Data Analysis using SQL"></a>
-<a href="https://github.com/yavnish3/Zomato-dataset-Analysis"><img src="assets/zomato.svg" width="49%" alt="Zomato Dataset Analysis"></a> <a href="https://github.com/yavnish3/Flight-Prediction-Data-Analysis"><img src="assets/flight.svg" width="49%" alt="Flight Prediction Data Analysis"></a>
 
 Aur dashboards dekhne hain? [Tableau Public par 11 pade hain](https://public.tableau.com/app/profile/yavnish3).
 
