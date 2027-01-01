@@ -1,7 +1,7 @@
 """Draws assets/game.svg: the public contribution calendar as a looping arcade shooter.
 
-Every active day is a monster, the ship clears them in date order and the score
-adds up that day's real contributions.
+Every active day is a monster that needs as many bullets as its level (1 to 4).
+The ship clears them in date order and the score adds up that day's real contributions.
 """
 import datetime as dt
 import random
@@ -61,8 +61,8 @@ for x, monsters in columns.items():
     path.append((t, x))
     at = x
     for y, level, count in sorted(monsters, reverse=True):
-        shots.append([t + .04, x, y, level, count])
-        t += .3
+        shots.append(([t + .04 + n * .24 for n in range(level)], x, y, level, count))
+        t += .06 + level * .24
     path.append((t, x))
 scale = min(1, MAX_PLAY / t)
 clear = t * scale
@@ -78,21 +78,33 @@ css, art, score = [], "", 0
 ship = "".join(f"{pct(s)}{{transform:translateX({x - LEFT:.1f}px)}}" for s, x in path)
 css.append(f"@keyframes ship{{{ship}{pct(clear + 2.6)}{{transform:translateX({at - LEFT:.1f}px)}}100%{{transform:translateX(0)}}}}")
 scores = [(0, 0)]
-for i, (fire, x, y, level, count) in enumerate(shots):
-    fire *= scale
-    hit = fire + .2 * scale
+for i, (fires, x, y, level, count) in enumerate(shots):
+    hits = [(f + .2) * scale for f in fires]
+    hit = hits[-1]  # the one that finishes it
     score += count
     scores.append((hit, score))
     color, cx = LEVELS[level], x + SIZE / 2
+    # Each hit flashes white, then the monster drops to the colour of the level below
+    fill, kick, left, since = "", "", level, 0
+    for h in hits[:-1]:
+        fill += f"{pct(since)},{pct(h)}{{fill:{LEVELS[left]}}}{pct(h + .01)},{pct(h + .07)}{{fill:#fff}}"
+        kick += f"{pct(h)}{{opacity:1;transform:translateY(0)}}{pct(h + .02)}{{opacity:1;transform:translateY(-4px)}}{pct(h + .1)}{{opacity:1;transform:translateY(0)}}"
+        left, since = left - 1, h + .08
+    if level > 1:
+        css.append(f"@keyframes c{i}{{{fill}{pct(since)},{pct(total_time - 1.1)}{{fill:{LEVELS[left]}}}{pct(total_time - 1)},100%{{fill:{color}}}}}")
     css.append(
-        f"@keyframes m{i}{{0%,{pct(hit)}{{opacity:1}}{pct(hit + .03)},{pct(total_time - 1)}{{opacity:0}}{pct(total_time - .5)},100%{{opacity:1}}}}"
-        f"@keyframes b{i}{{0%,{pct(fire)}{{opacity:0;transform:translateY(0)}}{pct(fire + .01)}{{opacity:1;transform:translateY(0)}}"
-        f"{pct(hit)}{{opacity:1;transform:translateY({y + 8 - SHIP_Y:.1f}px)}}{pct(hit + .01)},100%{{opacity:0;transform:translateY({y + 8 - SHIP_Y:.1f}px)}}}}"
-        f"@keyframes x{i}{{0%,{pct(hit)}{{opacity:0;transform:scale(.3)}}{pct(hit + .02)}{{opacity:1;transform:scale(.5)}}{pct(hit + .4)},100%{{opacity:0;transform:scale(1.9)}}}}")
-    art += (f'<g class="a" style="animation-name:m{i}"><rect x="{x:.1f}" y="{y:.1f}" width="{SIZE}" height="{SIZE}" rx="5" fill="{color}"/>'
+        f"@keyframes m{i}{{0%{{opacity:1;transform:translateY(0)}}{kick}{pct(hit)}{{opacity:1}}{pct(hit + .03)},{pct(total_time - 1)}{{opacity:0}}{pct(total_time - .5)},100%{{opacity:1}}}}"
+        f"@keyframes x{i}{{0%,{pct(hit)}{{opacity:0;transform:scale(.3)}}{pct(hit + .02)}{{opacity:1;transform:scale(.5)}}{pct(hit + .4)},100%{{opacity:0;transform:scale({1.5 + level * .35:.2f})}}}}")
+    for n, (fire, h) in enumerate(zip(fires, hits)):
+        fire *= scale
+        up = f"translateY({y + 8 - SHIP_Y:.1f}px)"
+        css.append(f"@keyframes b{i}-{n}{{0%,{pct(fire)}{{opacity:0;transform:translateY(0)}}{pct(fire + .01)}{{opacity:1;transform:translateY(0)}}"
+                   f"{pct(h)}{{opacity:1;transform:{up}}}{pct(h + .01)},100%{{opacity:0;transform:{up}}}}}")
+        art += f'<rect class="a o" style="animation-name:b{i}-{n}" x="{cx - 2:.1f}" y="{SHIP_Y - 12}" width="4" height="14" rx="2" fill="{CREAM}"/>'
+    hurt = f' class="a" style="animation-name:c{i}"' if level > 1 else ""
+    art += (f'<g class="a" style="animation-name:m{i}"><rect{hurt} x="{x:.1f}" y="{y:.1f}" width="{SIZE}" height="{SIZE}" rx="5" fill="{color}"/>'
             f'<path d="M{x + 4:.1f} {y + 5:.1f}h3v4h-3zM{x + 10:.1f} {y + 5:.1f}h3v4h-3zM{x + 5:.1f} {y + 12:.1f}h7v2h-7z" fill="{INK}"/></g>'
-            f'<path class="a o" style="animation-name:x{i}" d="M{cx:.1f} {y - 3:.1f}v6m0 11v6M{cx - 11.5:.1f} {y + 8.5:.1f}h6m11 0h6M{cx - 8:.1f} {y + .5:.1f}l4 4m8 8l4 4m0-16l-4 4m-8 8l-4 4" stroke="{color}" stroke-width="3" stroke-linecap="round"/>'
-            f'<rect class="a o" style="animation-name:b{i}" x="{cx - 2:.1f}" y="{SHIP_Y - 12}" width="4" height="14" rx="2" fill="{CREAM}"/>')
+            f'<path class="a o" style="animation-name:x{i}" d="M{cx:.1f} {y - 3:.1f}v6m0 11v6M{cx - 11.5:.1f} {y + 8.5:.1f}h6m11 0h6M{cx - 8:.1f} {y + .5:.1f}l4 4m8 8l4 4m0-16l-4 4m-8 8l-4 4" stroke="{color}" stroke-width="3" stroke-linecap="round"/>')
 
 board = ""
 for i, (start, value) in enumerate(scores):
@@ -121,8 +133,8 @@ svg = f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1192 408" role="i
 {months}<g fill="{EMPTY}">{grid}</g>{art}
 <g class="a" style="animation-name:ship"><g transform="translate({sx - 16:.1f} {SHIP_Y})"><path class="f" d="M12 32h8v10h-8z" fill="#FF6A3D"/><path d="M14 0h4v6h4v8h6v6h4v12h-8v-4H8v4H0V20h4v-6h6V6h4z" fill="{LIME}"/><path d="M14 12h4v8h-4z" fill="{INK}"/></g></g>
 <g class="a o" style="animation-name:end"><rect x="346" y="160" width="500" height="104" rx="20" fill="{LIME}"/><text x="596" y="230" text-anchor="middle" font-size="50" fill="{INK}" {BLACK}>STAGE CLEAR!</text></g>
-<text x="994" y="387" text-anchor="end" font-size="18" fill="{CREAM}" {SANS}>chhota monster</text>{legend}<text x="1104" y="387" font-size="18" fill="{CREAM}" {SANS}>boss</text></svg>
+<text x="994" y="387" text-anchor="end" font-size="18" fill="{CREAM}" {SANS}>1 goli</text>{legend}<text x="1104" y="387" font-size="18" fill="{CREAM}" {SANS}>4 goli</text></svg>
 '''
 with open(OUT, "w", encoding="utf-8") as f:
     f.write(svg)
-print(score, "contributions,", len(shots), "active days,", f"{total_time:.1f}s loop,", len(svg) // 1024, "KB")
+print(score, "contributions,", len(shots), "active days,", sum(len(f) for f, *_ in shots), "bullets,", f"{total_time:.1f}s loop,", len(svg) // 1024, "KB")
