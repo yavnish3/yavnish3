@@ -49,23 +49,50 @@ folder = pathlib.Path("assets/repos")
 folder.mkdir(parents=True, exist_ok=True)
 
 
-def tile(i, title, language, date):
+# 8x8 pixel icons
+ICONS = {
+    "Python": ".####... ##.##... #####... ...###.. .####... ##...... ##....## .######.",  # snake
+    "SQL": ".######. ######## .######. #......# ######## #......# ######## .######.",  # database
+    "Jupyter Notebook": "......## ......## ...##.## ...##.## ...##.## ##.##.## ##.##.## ##.##.##",  # bar chart
+    "Dart": ".######. .#....#. .#....#. .#....#. .#....#. .######. .##..##. .######.",  # phone
+    "Java": "..#..#.. .#..#... ........ ######.. ######## ######.# ######## .####...",  # coffee
+    "C++": "...##... .######. .##..##. ##....## ##....## .##..##. .######. ...##...",  # gear
+}
+CHEST = ".######. ######## #......# ######## ###..### ###..### ######## ########"
+TURN = .7  # seconds the menu cursor stays on each stage
+
+
+def pixel_box(x, y, w, h, c=6):
+    """Rectangle with stepped, 8-bit style corners."""
+    return (f"M{x + 2 * c} {y}h{w - 4 * c}v{c / 2:g}h{c}v{c / 2:g}h{c / 2:g}v{c / 2:g}h{c / 2:g}v{h - 3 * c}h-{c / 2:g}v{c / 2:g}h-{c / 2:g}v{c / 2:g}h-{c}v{c / 2:g}"
+            f"h-{w - 4 * c}v-{c / 2:g}h-{c}v-{c / 2:g}h-{c / 2:g}v-{c / 2:g}h-{c / 2:g}v-{h - 3 * c}h{c / 2:g}v-{c / 2:g}h{c / 2:g}v-{c / 2:g}h{c}z")
+
+
+def tile(i, title, language, date, stars, count):
     color = COLORS.get(language, "#FFF8E7")
     label = {"Jupyter Notebook": "Jupyter", "Dart": "Flutter"}.get(language, language)
     size = min(25, int(286 / (len(title) * .68)))
     title, label = html.escape(title), html.escape(label)
-    delay = (i - 1) * .14  # staggered, so a wave runs through the grid
-    return f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 84" role="img" aria-label="{title}, {label}, {date}">
-<style>.b{{animation:b 5s ease-in-out {delay:.2f}s infinite}}.s{{animation:s 5s ease-in-out {delay:.2f}s infinite}}
-@keyframes b{{0%,24%,100%{{transform:translateY(0)}}12%{{transform:translateY(-5px)}}}}
-@keyframes s{{0%{{transform:translateX(0)}}30%,100%{{transform:translateX(560px)}}}}
-@media (prefers-reduced-motion:reduce){{.b,.s{{animation:none}}}}</style>
-<clipPath id="c"><rect x="5" y="9" width="370" height="68" rx="18"/></clipPath>
-<g class="b"><rect x="3" y="7" width="374" height="72" rx="20" fill="{color}"/><g clip-path="url(#c)"><rect x="5" y="9" width="370" height="68" fill="{color}"/><rect x="5" y="9" width="58" height="68" fill="{INK}"/>
-<path class="s" d="M-90 77l30-68h44l-30 68z" fill="#fff" opacity=".45"/></g>
-<text x="34" y="51" text-anchor="middle" font-size="22" fill="{color}" {BLACK}>{i:02d}</text>
-<text x="76" y="40" font-size="{size}" fill="{INK}" {BLACK}>{title}</text>
-<text x="76" y="65" font-size="18" fill="{INK}" {SANS}>{label} · {date}</text></g></svg>
+    icon = "".join(f"M{18 + x * 4} {16 + y * 4}h4v4h-4z" for y, row in enumerate(ICONS.get(language, CHEST).split())
+                   for x, bit in enumerate(row) if bit == "#")
+    loop = count * TURN  # every tile shares one loop, and its own slot in it
+    on, off = (i - 1) / count * 100, i / count * 100
+    rest = f"{max(0, on - .01):.2f}%" if i > 1 else ""
+    idle = (lambda prop: f"0%,{rest}{{{prop}}}" if rest else "")
+    tail = "" if i == count else f"{off + .01:.2f}%,"
+    extra = f" · ★ {stars}" if stars >= 5 else ""
+    return f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 88" role="img" aria-label="Stage {i}: {title}, {label}, {date}">
+<style>.a{{animation-duration:{loop:.1f}s;animation-iteration-count:infinite}}.o{{opacity:0;animation-name:o}}.b{{animation-name:b}}.i{{animation:i 1s steps(2) infinite}}.k{{animation:k .35s steps(2) infinite}}
+@keyframes o{{{idle("opacity:0")}{on:.2f}%,{off:.2f}%{{opacity:1}}{tail}100%{{opacity:0}}}}
+@keyframes b{{{idle("transform:translateY(0)")}{on:.2f}%{{transform:translateY(0)}}{(on + off) / 2:.2f}%{{transform:translateY(-5px)}}{off:.2f}%,100%{{transform:translateY(0)}}}}
+@keyframes i{{50%{{transform:translateY(-4px)}}}}@keyframes k{{50%{{opacity:.35}}}}
+@media (prefers-reduced-motion:reduce){{.a,.i,.k{{animation:none}}}}</style>
+<g class="a b"><path d="{pixel_box(3, 8, 374, 74)}" fill="{color}"/><path d="{pixel_box(5, 10, 58, 70)}" fill="{INK}"/>
+<g class="i"><path d="{icon}" fill="{color}"/></g>
+<text x="34" y="72" text-anchor="middle" font-size="17" fill="#FFF8E7" {BLACK}>{i:02d}</text>
+<text x="76" y="42" font-size="{size}" fill="{INK}" {BLACK}>{title}</text>
+<text x="76" y="67" font-size="18" fill="{INK}" {SANS}>{label} · {date}{extra}</text>
+<g class="a o"><path d="{pixel_box(3, 8, 374, 74)}" fill="none" stroke="#fff" stroke-width="5"/><g class="k"><path d="M296 53h4v2h4v2h4v2h4v4h-4v2h-4v2h-4v2h-4z" fill="{INK}"/><text x="314" y="67" font-size="17" fill="{INK}" {BLACK}>PLAY</text></g></g></g></svg>
 '''
 
 
@@ -75,7 +102,7 @@ for i, r in enumerate(repos, 1):
     title = NAMES.get(name, name)
     language = LANGUAGES.get(name) or r["language"] or "Repo"
     date = f'{dt.datetime.fromisoformat(r["pushed_at"].replace("Z", "+00:00")):%b %Y}'
-    svg = tile(i, title, language, date)
+    svg = tile(i, title, language, date, r["stargazers_count"], len(repos))
     # New file name whenever the image changes: GitHub caches images by path and ignores query strings
     file = f"{name}-{hashlib.sha1(svg.encode()).hexdigest()[:8]}.svg"
     (folder / file).write_text(svg, encoding="utf-8")
