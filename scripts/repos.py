@@ -5,16 +5,15 @@ import json
 import os
 import pathlib
 import re
-import textwrap
 import urllib.request
 
 USER = "yavnish3"
 START, END = "<!-- repos:start -->", "<!-- repos:end -->"
 NAMES = {
-    "Walmart_Sales_Analysis": "Walmart Sales Analysis",
-    "Black-Friday-Data-Analysis-": "Black Friday Data Analysis",
+    "Walmart_Sales_Analysis": "Walmart Sales",
+    "Black-Friday-Data-Analysis-": "Black Friday Sales",
     "IPL-Data-Analysis-using-SQL": "IPL Data Analysis",
-    "Zomato-dataset-Analysis": "Zomato Dataset Analysis",
+    "Zomato-dataset-Analysis": "Zomato Dataset",
     "Flight-Prediction-Data-Analysis": "Flight Prediction",
     "Advanced-House-Price-Prediction": "House Price Prediction",
     "Social-Media-App": "Social Media App",
@@ -52,17 +51,20 @@ folder.mkdir(parents=True, exist_ok=True)
 def tile(i, title, language, date):
     color = COLORS.get(language, "#FFF8E7")
     label = {"Jupyter Notebook": "Jupyter", "Dart": "Flutter"}.get(language, language)
-    lines = textwrap.wrap(title, 16)[:2]
-    size = min(34, int(324 / (max(map(len, lines)) * .68)))
-    text = "".join(f'<text x="26" y="{96 + n * 38}" font-size="{size}" fill="{INK}" {BLACK}>{html.escape(line)}</text>'
-                   for n, line in enumerate(lines))
-    w = len(label) * 13 + 34
-    return f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 216" role="img" aria-label="{html.escape(title)}, {html.escape(label)}, {date}">
-<rect x="4" y="4" width="372" height="208" rx="24" fill="{color}" stroke="{INK}" stroke-width="6"/>
-<text x="26" y="46" font-size="22" fill="{INK}" {BLACK}>{i:02d}</text>
-<text x="354" y="46" text-anchor="end" font-size="22" fill="{INK}" {SANS}>{date}</text>
-{text}
-<rect x="26" y="154" width="{w}" height="40" rx="20" fill="{INK}"/><text x="{26 + w / 2}" y="181" text-anchor="middle" font-size="21" fill="{color}" {SANS}>{html.escape(label)}</text></svg>
+    size = min(25, int(286 / (len(title) * .68)))
+    title, label = html.escape(title), html.escape(label)
+    delay = (i - 1) * .14  # staggered, so a wave runs through the grid
+    return f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 84" role="img" aria-label="{title}, {label}, {date}">
+<style>.b{{animation:b 5s ease-in-out {delay:.2f}s infinite}}.s{{animation:s 5s ease-in-out {delay:.2f}s infinite}}
+@keyframes b{{0%,24%,100%{{transform:translateY(0)}}12%{{transform:translateY(-5px)}}}}
+@keyframes s{{0%{{transform:translateX(0)}}30%,100%{{transform:translateX(560px)}}}}
+@media (prefers-reduced-motion:reduce){{.b,.s{{animation:none}}}}</style>
+<clipPath id="c"><rect x="5" y="9" width="370" height="68" rx="18"/></clipPath>
+<g class="b"><rect x="3" y="7" width="374" height="72" rx="20" fill="{INK}"/><g clip-path="url(#c)"><rect x="5" y="9" width="370" height="68" fill="{color}"/><rect x="5" y="9" width="58" height="68" fill="{INK}"/>
+<path class="s" d="M-90 77l30-68h44l-30 68z" fill="#fff" opacity=".45"/></g>
+<text x="34" y="51" text-anchor="middle" font-size="22" fill="{color}" {BLACK}>{i:02d}</text>
+<text x="76" y="40" font-size="{size}" fill="{INK}" {BLACK}>{title}</text>
+<text x="76" y="65" font-size="18" fill="{INK}" {SANS}>{label} · {date}</text></g></svg>
 '''
 
 
