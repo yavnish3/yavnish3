@@ -4,13 +4,13 @@
 
 Din mein Paytm par data analyst. Pehle Android aur Flutter apps banata tha, ab numbers ke peeche hoon. Ayodhya se, Noida mein.
 
-<img src="assets/stats.svg" width="100%" alt="4+ saal data analysis, 30+ ghante manual kaam bacha har hafte, 11 public Tableau dashboards">
-
 ## Mera toolkit
 
 <img src="assets/skill-sql.svg" width="49%" alt="SQL: MySQL, PostgreSQL, SQL Server, CTEs, Window Functions, Stored Procedures, Query Optimisation"> <img src="assets/skill-python.svg" width="49%" alt="Python: Pandas, NumPy, Matplotlib, Seaborn, ETL, Data Cleaning, Data Wrangling">
 <img src="assets/skill-bi.svg" width="49%" alt="Dashboards: Power BI, DAX, Tableau, Apache Superset, KPI Dashboards"> <img src="assets/skill-excel.svg" width="49%" alt="Excel + Sheets: Pivot Tables, VBA Macros, Power Query, VLOOKUP, Google Sheets, Apps Script">
 <img src="assets/skill-analysis.svg" width="49%" alt="Analysis: Funnel Analysis, EDA, A/B Testing, Root Cause Analysis, Hypothesis Testing"> <img src="assets/skill-workflow.svg" width="49%" alt="Workflow: Git, GitHub, Jupyter, VS Code, Jira, Data Reconciliation">
+
+<img src="assets/stats.svg" width="100%" alt="4+ saal data analysis, 30+ ghante manual kaam bacha har hafte, 11 public Tableau dashboards">
 
 ## Kaam dekho
 
