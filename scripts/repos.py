@@ -1,5 +1,6 @@
 """Draws a tile per public repo and lists them in README.md, most recently updated first."""
 import datetime as dt
+import hashlib
 import html
 import json
 import os
@@ -41,7 +42,7 @@ repos.sort(key=lambda r: r["pushed_at"], reverse=True)
 
 INK = "#14121F"
 COLORS = {"Python": "#FF86C8", "SQL": "#D2FF3C", "Jupyter Notebook": "#FF6A3D",
-          "Dart": "#FFF8E7", "Java": "#9DB2FF", "C++": "#FFD23C"}
+          "Dart": "#FFE08A", "Java": "#9DB2FF", "C++": "#7FE7C4"}
 BLACK = "font-family=\"'Arial Black','Segoe UI Black','Helvetica Neue',Arial,sans-serif\" font-weight=\"900\""
 SANS = "font-family=\"'Helvetica Neue','Segoe UI',Arial,sans-serif\" font-weight=\"700\""
 folder = pathlib.Path("assets/repos")
@@ -60,7 +61,7 @@ def tile(i, title, language, date):
 @keyframes s{{0%{{transform:translateX(0)}}30%,100%{{transform:translateX(560px)}}}}
 @media (prefers-reduced-motion:reduce){{.b,.s{{animation:none}}}}</style>
 <clipPath id="c"><rect x="5" y="9" width="370" height="68" rx="18"/></clipPath>
-<g class="b"><rect x="3" y="7" width="374" height="72" rx="20" fill="{INK}"/><g clip-path="url(#c)"><rect x="5" y="9" width="370" height="68" fill="{color}"/><rect x="5" y="9" width="58" height="68" fill="{INK}"/>
+<g class="b"><rect x="3" y="7" width="374" height="72" rx="20" fill="{color}"/><g clip-path="url(#c)"><rect x="5" y="9" width="370" height="68" fill="{color}"/><rect x="5" y="9" width="58" height="68" fill="{INK}"/>
 <path class="s" d="M-90 77l30-68h44l-30 68z" fill="#fff" opacity=".45"/></g>
 <text x="34" y="51" text-anchor="middle" font-size="22" fill="{color}" {BLACK}>{i:02d}</text>
 <text x="76" y="40" font-size="{size}" fill="{INK}" {BLACK}>{title}</text>
@@ -74,9 +75,11 @@ for i, r in enumerate(repos, 1):
     title = NAMES.get(name, name)
     language = LANGUAGES.get(name) or r["language"] or "Repo"
     date = f'{dt.datetime.fromisoformat(r["pushed_at"].replace("Z", "+00:00")):%b %Y}'
-    (folder / f"{name}.svg").write_text(tile(i, title, language, date), encoding="utf-8")
+    svg = tile(i, title, language, date)
+    (folder / f"{name}.svg").write_text(svg, encoding="utf-8")
+    version = hashlib.sha1(svg.encode()).hexdigest()[:8]  # new URL when the image changes, so no stale cache
     kept.add(f"{name}.svg")
-    tiles.append(f'<a href="{r["html_url"]}"><img src="assets/repos/{name}.svg" width="32%" '
+    tiles.append(f'<a href="{r["html_url"]}"><img src="assets/repos/{name}.svg?v={version}" width="32%" '
                  f'alt="{html.escape(title)}, {html.escape(language)}, {date}"></a>')
 for old in folder.glob("*.svg"):
     if old.name not in kept:
