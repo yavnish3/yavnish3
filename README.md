@@ -4,6 +4,10 @@
 
 Din mein Paytm par data analyst. Pehle Android aur Flutter apps banata tha, ab numbers ke peeche hoon. Ayodhya se, Noida mein.
 
+## Contributions
+
+<img src="assets/contributions.svg" width="100%" alt="GitHub contributions, pichhle 1 saal ka graph">
+
 ## Mera toolkit
 
 <img src="assets/skill-sql.svg" width="49%" alt="SQL: MySQL, PostgreSQL, SQL Server, CTEs, Window Functions, Stored Procedures, Query Optimisation"> <img src="assets/skill-python.svg" width="49%" alt="Python: Pandas, NumPy, Matplotlib, Seaborn, ETL, Data Cleaning, Data Wrangling">
@@ -25,10 +29,6 @@ Aur dashboards dekhne hain? [Tableau Public par 11 pade hain](https://public.tab
 - **Data:** [House Price Prediction](https://github.com/yavnish3/Advanced-House-Price-Prediction)
 - **Android (Java):** [E-commerce App](https://github.com/yavnish3/E-commerce-app) · [QR Bar Scanner](https://github.com/yavnish3/QR-Bar-Scanner) · [School App](https://github.com/yavnish3/My_School_App)
 - **Flutter (Dart):** [Chat](https://github.com/yavnish3/flutter_chat) · [Shop](https://github.com/yavnish3/shop_app) · [Meals](https://github.com/yavnish3/meals_app) · [Great Places](https://github.com/yavnish3/great_places) · [Wall Decore](https://github.com/yavnish3/wall_decore)
-
-## Contributions
-
-<img src="assets/contributions.svg" width="100%" alt="GitHub contributions, pichhle 1 saal ka graph">
 
 ## Ab tak ka scene
 
