@@ -76,10 +76,11 @@ for i, r in enumerate(repos, 1):
     language = LANGUAGES.get(name) or r["language"] or "Repo"
     date = f'{dt.datetime.fromisoformat(r["pushed_at"].replace("Z", "+00:00")):%b %Y}'
     svg = tile(i, title, language, date)
-    (folder / f"{name}.svg").write_text(svg, encoding="utf-8")
-    version = hashlib.sha1(svg.encode()).hexdigest()[:8]  # new URL when the image changes, so no stale cache
-    kept.add(f"{name}.svg")
-    tiles.append(f'<a href="{r["html_url"]}"><img src="assets/repos/{name}.svg?v={version}" width="32%" '
+    # New file name whenever the image changes: GitHub caches images by path and ignores query strings
+    file = f"{name}-{hashlib.sha1(svg.encode()).hexdigest()[:8]}.svg"
+    (folder / file).write_text(svg, encoding="utf-8")
+    kept.add(file)
+    tiles.append(f'<a href="{r["html_url"]}"><img src="assets/repos/{file}" width="32%" '
                  f'alt="{html.escape(title)}, {html.escape(language)}, {date}"></a>')
 for old in folder.glob("*.svg"):
     if old.name not in kept:
