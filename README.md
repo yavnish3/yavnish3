@@ -20,6 +20,16 @@ Din mein Paytm par data analyst. Pehle Android aur Flutter apps banata tha, ab n
 
 Aur dashboards dekhne hain? [Tableau Public par 11 pade hain](https://public.tableau.com/app/profile/yavnish3).
 
+### Baaki repos
+
+- **Data:** [House Price Prediction](https://github.com/yavnish3/Advanced-House-Price-Prediction)
+- **Android (Java):** [E-commerce App](https://github.com/yavnish3/E-commerce-app) · [QR Bar Scanner](https://github.com/yavnish3/QR-Bar-Scanner) · [School App](https://github.com/yavnish3/My_School_App)
+- **Flutter (Dart):** [Chat](https://github.com/yavnish3/flutter_chat) · [Shop](https://github.com/yavnish3/shop_app) · [Meals](https://github.com/yavnish3/meals_app) · [Great Places](https://github.com/yavnish3/great_places) · [Wall Decore](https://github.com/yavnish3/wall_decore)
+
+## Contributions
+
+<img src="assets/contributions.svg" width="100%" alt="GitHub contributions, pichhle 1 saal ka graph">
+
 ## Ab tak ka scene
 
 **Paytm, Data Analyst** (Oct 2023 se ab tak)
