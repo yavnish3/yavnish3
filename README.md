@@ -4,12 +4,12 @@
 
 Din mein Paytm par data analyst. Pehle Android aur Flutter apps banata tha, ab numbers ke peeche hoon. Ayodhya se, Noida mein.
 
-## Contributions
+## Player 1: contributions
 
-<img src="assets/contributions.svg" width="100%" alt="GitHub contributions, pichhle 1 saal ka graph">
+<img src="assets/game.svg" width="100%" alt="Arcade game jismein har monster ek active din hai, pichhle 1 saal ke GitHub contributions">
 
 <!-- repos:start -->
-## Saare 21 repos, naya se purana
+## Stage select: saare 21 repos
 
 <a href="https://github.com/yavnish3/sql_daily_bot"><img src="assets/repos/sql_daily_bot-7bfd365a.svg" width="32%" alt="sql_daily_bot, Python, Jan 2027"></a> <a href="https://github.com/yavnish3/test_demo_y_v"><img src="assets/repos/test_demo_y_v-22cdbd59.svg" width="32%" alt="test_demo_y_v, Python, Dec 2026"></a> <a href="https://github.com/yavnish3/test_y_30sec"><img src="assets/repos/test_y_30sec-b17cc7cd.svg" width="32%" alt="test_y_30sec, Python, Dec 2026"></a>
 <a href="https://github.com/yavnish3/test_in_up"><img src="assets/repos/test_in_up-f78d67ad.svg" width="32%" alt="test_in_up, Python, Dec 2026"></a> <a href="https://github.com/yavnish3/insta_post"><img src="assets/repos/insta_post-1b7b9a77.svg" width="32%" alt="insta_post, Python, Nov 2026"></a> <a href="https://github.com/yavnish3/Walmart_Sales_Analysis"><img src="assets/repos/Walmart_Sales_Analysis-37ecffa3.svg" width="32%" alt="Walmart Sales, SQL, Aug 2023"></a>
@@ -20,7 +20,7 @@ Din mein Paytm par data analyst. Pehle Android aur Flutter apps banata tha, ab n
 <a href="https://github.com/yavnish3/E-commerce-app"><img src="assets/repos/E-commerce-app-29fca267.svg" width="32%" alt="E-commerce App, Java, Oct 2020"></a> <a href="https://github.com/yavnish3/QR-Bar-Scanner"><img src="assets/repos/QR-Bar-Scanner-3b8cbc48.svg" width="32%" alt="QR Bar Scanner, Java, Sep 2020"></a> <a href="https://github.com/yavnish3/My_School_App"><img src="assets/repos/My_School_App-ecaaa727.svg" width="32%" alt="School App, Java, May 2020"></a>
 <!-- repos:end -->
 
-## Mera toolkit
+## Power-ups: mere skills
 
 <img src="assets/skill-sql.svg" width="49%" alt="SQL: MySQL, PostgreSQL, SQL Server, CTEs, Window Functions, Stored Procedures, Query Optimisation"> <img src="assets/skill-python.svg" width="49%" alt="Python: Pandas, NumPy, Matplotlib, Seaborn, ETL, Data Cleaning, Data Wrangling">
 <img src="assets/skill-bi.svg" width="49%" alt="Dashboards: Power BI, DAX, Tableau, Apache Superset, KPI Dashboards"> <img src="assets/skill-excel.svg" width="49%" alt="Excel + Sheets: Pivot Tables, VBA Macros, Power Query, VLOOKUP, Google Sheets, Apps Script">
@@ -28,7 +28,7 @@ Din mein Paytm par data analyst. Pehle Android aur Flutter apps banata tha, ab n
 
 <img src="assets/stats.svg" width="100%" alt="4+ saal data analysis, 30+ ghante manual kaam bacha har hafte, 11 public Tableau dashboards">
 
-## Kaam dekho
+## Main missions: projects
 
 <a href="https://github.com/yavnish3/Walmart_Sales_Analysis"><img src="assets/walmart.svg" width="49%" alt="Walmart Sales Analysis in SQL"></a> <a href="https://github.com/yavnish3/Black-Friday-Data-Analysis-"><img src="assets/blackfriday.svg" width="49%" alt="Black Friday Sales Analysis in Python"></a>
 <a href="https://github.com/yavnish3/Social-Media-App"><img src="assets/social.svg" width="49%" alt="Social Media App, Java and Firebase"></a> <a href="https://github.com/yavnish3/IPL-Data-Analysis-using-SQL"><img src="assets/ipl.svg" width="49%" alt="IPL Data Analysis using SQL"></a>
@@ -36,7 +36,7 @@ Din mein Paytm par data analyst. Pehle Android aur Flutter apps banata tha, ab n
 
 Aur dashboards dekhne hain? [Tableau Public par 11 pade hain](https://public.tableau.com/app/profile/yavnish3).
 
-## Ab tak ka scene
+## Quest log: experience
 
 **Paytm, Data Analyst** (Oct 2023 se ab tak)
 - Manual Excel reports ko Python aur SQL pipelines par daala, har hafte 30+ ghante bache
@@ -46,6 +46,6 @@ Aur dashboards dekhne hain? [Tableau Public par 11 pade hain](https://public.tab
 **Tech Mahindra, Associate Software Engineer** (Nov 2021 se Apr 2023)
 - MIS, SLA aur incident reports, Excel aur SQL automation ke saath
 
-## Milte hain
+## Co-op mode: milte hain
 
 [LinkedIn](https://www.linkedin.com/in/yavnish3) · [Tableau](https://public.tableau.com/app/profile/yavnish3) · [X par @avnish_ydv](https://x.com/avnish_ydv) · [Saare repos](https://github.com/yavnish3?tab=repositories)
