@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 216" role="img" aria-label="Walmart Sales Analysis, SQL, Aug 2023">
+<rect x="4" y="4" width="372" height="208" rx="24" fill="#D2FF3C" stroke="#14121F" stroke-width="6"/>
+<text x="26" y="46" font-size="22" fill="#14121F" font-family="'Arial Black','Segoe UI Black','Helvetica Neue',Arial,sans-serif" font-weight="900">06</text>
+<text x="354" y="46" text-anchor="end" font-size="22" fill="#14121F" font-family="'Helvetica Neue','Segoe UI',Arial,sans-serif" font-weight="700">Aug 2023</text>
+<text x="26" y="96" font-size="34" fill="#14121F" font-family="'Arial Black','Segoe UI Black','Helvetica Neue',Arial,sans-serif" font-weight="900">Walmart Sales</text><text x="26" y="134" font-size="34" fill="#14121F" font-family="'Arial Black','Segoe UI Black','Helvetica Neue',Arial,sans-serif" font-weight="900">Analysis</text>
+<rect x="26" y="154" width="73" height="40" rx="20" fill="#14121F"/><text x="62.5" y="181" text-anchor="middle" font-size="21" fill="#D2FF3C" font-family="'Helvetica Neue','Segoe UI',Arial,sans-serif" font-weight="700">SQL</text></svg>

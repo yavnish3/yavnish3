@@ -8,6 +8,18 @@ Din mein Paytm par data analyst. Pehle Android aur Flutter apps banata tha, ab n
 
 <img src="assets/contributions.svg" width="100%" alt="GitHub contributions, pichhle 1 saal ka graph">
 
+<!-- repos:start -->
+## Saare 21 repos, naya se purana
+
+<a href="https://github.com/yavnish3/sql_daily_bot"><img src="assets/repos/sql_daily_bot.svg" width="32%" alt="sql_daily_bot, Python, Jan 2027"></a> <a href="https://github.com/yavnish3/test_demo_y_v"><img src="assets/repos/test_demo_y_v.svg" width="32%" alt="test_demo_y_v, Python, Dec 2026"></a> <a href="https://github.com/yavnish3/test_y_30sec"><img src="assets/repos/test_y_30sec.svg" width="32%" alt="test_y_30sec, Python, Dec 2026"></a>
+<a href="https://github.com/yavnish3/test_in_up"><img src="assets/repos/test_in_up.svg" width="32%" alt="test_in_up, Python, Dec 2026"></a> <a href="https://github.com/yavnish3/insta_post"><img src="assets/repos/insta_post.svg" width="32%" alt="insta_post, Python, Nov 2026"></a> <a href="https://github.com/yavnish3/Walmart_Sales_Analysis"><img src="assets/repos/Walmart_Sales_Analysis.svg" width="32%" alt="Walmart Sales Analysis, SQL, Aug 2023"></a>
+<a href="https://github.com/yavnish3/IPL-Data-Analysis-using-SQL"><img src="assets/repos/IPL-Data-Analysis-using-SQL.svg" width="32%" alt="IPL Data Analysis, SQL, Jul 2023"></a> <a href="https://github.com/yavnish3/Advanced-House-Price-Prediction"><img src="assets/repos/Advanced-House-Price-Prediction.svg" width="32%" alt="House Price Prediction, Jupyter Notebook, Jun 2023"></a> <a href="https://github.com/yavnish3/Flight-Prediction-Data-Analysis"><img src="assets/repos/Flight-Prediction-Data-Analysis.svg" width="32%" alt="Flight Prediction, Jupyter Notebook, May 2023"></a>
+<a href="https://github.com/yavnish3/Zomato-dataset-Analysis"><img src="assets/repos/Zomato-dataset-Analysis.svg" width="32%" alt="Zomato Dataset Analysis, Jupyter Notebook, May 2023"></a> <a href="https://github.com/yavnish3/Black-Friday-Data-Analysis-"><img src="assets/repos/Black-Friday-Data-Analysis-.svg" width="32%" alt="Black Friday Data Analysis, Jupyter Notebook, May 2023"></a> <a href="https://github.com/yavnish3/bike_rent_app"><img src="assets/repos/bike_rent_app.svg" width="32%" alt="Bike Rent App, C++, Jun 2022"></a>
+<a href="https://github.com/yavnish3/wall_decore"><img src="assets/repos/wall_decore.svg" width="32%" alt="Wall Decore, Dart, Sep 2021"></a> <a href="https://github.com/yavnish3/Social-Media-App"><img src="assets/repos/Social-Media-App.svg" width="32%" alt="Social Media App, Java, Aug 2021"></a> <a href="https://github.com/yavnish3/flutter_chat"><img src="assets/repos/flutter_chat.svg" width="32%" alt="Flutter Chat, Dart, Jun 2021"></a>
+<a href="https://github.com/yavnish3/great_places"><img src="assets/repos/great_places.svg" width="32%" alt="Great Places, Dart, Jun 2021"></a> <a href="https://github.com/yavnish3/shop_app"><img src="assets/repos/shop_app.svg" width="32%" alt="Shop App, Dart, Jun 2021"></a> <a href="https://github.com/yavnish3/meals_app"><img src="assets/repos/meals_app.svg" width="32%" alt="Meals App, Dart, May 2021"></a>
+<a href="https://github.com/yavnish3/E-commerce-app"><img src="assets/repos/E-commerce-app.svg" width="32%" alt="E-commerce App, Java, Oct 2020"></a> <a href="https://github.com/yavnish3/QR-Bar-Scanner"><img src="assets/repos/QR-Bar-Scanner.svg" width="32%" alt="QR Bar Scanner, Java, Sep 2020"></a> <a href="https://github.com/yavnish3/My_School_App"><img src="assets/repos/My_School_App.svg" width="32%" alt="School App, Java, May 2020"></a>
+<!-- repos:end -->
+
 ## Mera toolkit
 
 <img src="assets/skill-sql.svg" width="49%" alt="SQL: MySQL, PostgreSQL, SQL Server, CTEs, Window Functions, Stored Procedures, Query Optimisation"> <img src="assets/skill-python.svg" width="49%" alt="Python: Pandas, NumPy, Matplotlib, Seaborn, ETL, Data Cleaning, Data Wrangling">
@@ -23,34 +35,6 @@ Din mein Paytm par data analyst. Pehle Android aur Flutter apps banata tha, ab n
 <a href="https://github.com/yavnish3/Zomato-dataset-Analysis"><img src="assets/zomato.svg" width="49%" alt="Zomato Dataset Analysis"></a> <a href="https://github.com/yavnish3/Flight-Prediction-Data-Analysis"><img src="assets/flight.svg" width="49%" alt="Flight Prediction Data Analysis"></a>
 
 Aur dashboards dekhne hain? [Tableau Public par 11 pade hain](https://public.tableau.com/app/profile/yavnish3).
-
-<!-- repos:start -->
-### Saare 21 repos, naya se purana
-
-| # | Repo | Language | Last update |
-|:-:|:--|:--|:--|
-| 1 | [**sql_daily_bot**](https://github.com/yavnish3/sql_daily_bot) | Python | Jan 2027 |
-| 2 | [**test_demo_y_v**](https://github.com/yavnish3/test_demo_y_v) | Python | Dec 2026 |
-| 3 | [**test_y_30sec**](https://github.com/yavnish3/test_y_30sec) | Python | Dec 2026 |
-| 4 | [**test_in_up**](https://github.com/yavnish3/test_in_up) | Python | Dec 2026 |
-| 5 | [**insta_post**](https://github.com/yavnish3/insta_post) | Python | Nov 2026 |
-| 6 | [**Walmart Sales Analysis**](https://github.com/yavnish3/Walmart_Sales_Analysis) | SQL | Aug 2023 |
-| 7 | [**IPL Data Analysis**](https://github.com/yavnish3/IPL-Data-Analysis-using-SQL) | SQL | Jul 2023 |
-| 8 | [**House Price Prediction**](https://github.com/yavnish3/Advanced-House-Price-Prediction) | Jupyter Notebook | Jun 2023 |
-| 9 | [**Flight Prediction**](https://github.com/yavnish3/Flight-Prediction-Data-Analysis) | Jupyter Notebook | May 2023 |
-| 10 | [**Zomato Dataset Analysis**](https://github.com/yavnish3/Zomato-dataset-Analysis) | Jupyter Notebook | May 2023 |
-| 11 | [**Black Friday Data Analysis**](https://github.com/yavnish3/Black-Friday-Data-Analysis-) | Jupyter Notebook | May 2023 |
-| 12 | [**Bike Rent App**](https://github.com/yavnish3/bike_rent_app) | C++ | Jun 2022 |
-| 13 | [**Wall Decore**](https://github.com/yavnish3/wall_decore) | Dart | Sep 2021 |
-| 14 | [**Social Media App**](https://github.com/yavnish3/Social-Media-App) | Java | Aug 2021 |
-| 15 | [**Flutter Chat**](https://github.com/yavnish3/flutter_chat) | Dart | Jun 2021 |
-| 16 | [**Great Places**](https://github.com/yavnish3/great_places) | Dart | Jun 2021 |
-| 17 | [**Shop App**](https://github.com/yavnish3/shop_app) | Dart | Jun 2021 |
-| 18 | [**Meals App**](https://github.com/yavnish3/meals_app) | Dart | May 2021 |
-| 19 | [**E-commerce App**](https://github.com/yavnish3/E-commerce-app) | Java | Oct 2020 |
-| 20 | [**QR Bar Scanner**](https://github.com/yavnish3/QR-Bar-Scanner) | Java | Sep 2020 |
-| 21 | [**School App**](https://github.com/yavnish3/My_School_App) | Java | May 2020 |
-<!-- repos:end -->
 
 ## Ab tak ka scene
 

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 216" role="img" aria-label="House Price Prediction, Jupyter, Jun 2023">
+<rect x="4" y="4" width="372" height="208" rx="24" fill="#FF6A3D" stroke="#14121F" stroke-width="6"/>
+<text x="26" y="46" font-size="22" fill="#14121F" font-family="'Arial Black','Segoe UI Black','Helvetica Neue',Arial,sans-serif" font-weight="900">08</text>
+<text x="354" y="46" text-anchor="end" font-size="22" fill="#14121F" font-family="'Helvetica Neue','Segoe UI',Arial,sans-serif" font-weight="700">Jun 2023</text>
+<text x="26" y="96" font-size="34" fill="#14121F" font-family="'Arial Black','Segoe UI Black','Helvetica Neue',Arial,sans-serif" font-weight="900">House Price</text><text x="26" y="134" font-size="34" fill="#14121F" font-family="'Arial Black','Segoe UI Black','Helvetica Neue',Arial,sans-serif" font-weight="900">Prediction</text>
+<rect x="26" y="154" width="125" height="40" rx="20" fill="#14121F"/><text x="88.5" y="181" text-anchor="middle" font-size="21" fill="#FF6A3D" font-family="'Helvetica Neue','Segoe UI',Arial,sans-serif" font-weight="700">Jupyter</text></svg>

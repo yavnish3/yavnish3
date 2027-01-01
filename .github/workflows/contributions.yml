@@ -19,7 +19,7 @@ jobs:
       # Save whatever did update, even if one of the scripts failed
       - if: ${{ !cancelled() }}
         run: |
-          git add assets/contributions.svg README.md
+          git add -A assets README.md
           git diff --cached --quiet && exit 0
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"

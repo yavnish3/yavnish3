@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 216" role="img" aria-label="Shop App, Flutter, Jun 2021">
+<rect x="4" y="4" width="372" height="208" rx="24" fill="#FFF8E7" stroke="#14121F" stroke-width="6"/>
+<text x="26" y="46" font-size="22" fill="#14121F" font-family="'Arial Black','Segoe UI Black','Helvetica Neue',Arial,sans-serif" font-weight="900">17</text>
+<text x="354" y="46" text-anchor="end" font-size="22" fill="#14121F" font-family="'Helvetica Neue','Segoe UI',Arial,sans-serif" font-weight="700">Jun 2021</text>
+<text x="26" y="96" font-size="34" fill="#14121F" font-family="'Arial Black','Segoe UI Black','Helvetica Neue',Arial,sans-serif" font-weight="900">Shop App</text>
+<rect x="26" y="154" width="125" height="40" rx="20" fill="#14121F"/><text x="88.5" y="181" text-anchor="middle" font-size="21" fill="#FFF8E7" font-family="'Helvetica Neue','Segoe UI',Arial,sans-serif" font-weight="700">Flutter</text></svg>
